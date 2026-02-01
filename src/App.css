@@ -1,0 +1,63 @@
+/* Lekko zielone tło dla całej strony */
+body {
+  margin: 0;
+  background-color: #eaf7ea; /* jasna zieleń */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Główny kontener aplikacji */
+.app {
+  padding: 24px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Tytuł aplikacji */
+.app_title {
+  font-size: 44px;
+  margin: 10px 0 6px;
+  letter-spacing: 0.5px;
+}
+
+/* Pasek pod tytułem (wschód / zachód / koordynaty) */
+.headerBar {
+  width: 100%;
+  max-width: 900px;
+  background-color: #f4fff4;
+  border: 1px solid #b6e2b6;
+  border-radius: 10px;
+  padding: 12px 18px;
+  margin-bottom: 20px;
+
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+}
+
+/* Lista miast */
+.list {
+  width: 620px;
+  max-width: calc(100% - 24px);
+  display: grid;
+  gap: 16px;
+}
+
+/* Widok szczegółów miasta */
+.details {
+  width: 900px;
+  max-width: calc(100% - 24px);
+}
+
+/* Przyciski (np. Wróć) */
+button {
+  border-radius: 8px;
+  border: 1px solid #b6e2b6;
+  background-color: #f1fbf1;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e0f3e0;
+}

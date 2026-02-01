@@ -1,0 +1,23 @@
+.forecast {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.forecast__item {
+  border: 1px solid #cfcfcf;
+  background: #f7f7f7;
+  border-radius: 8px;
+  padding: 8px;
+  text-align: center;
+}
+
+.forecast__day {
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.forecast__temp {
+  margin-top: 6px;
+}
