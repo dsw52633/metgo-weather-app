@@ -1,45 +1,63 @@
-# Programowanie Front-end (szbalon projektu)
+# MetGo 🌤️  
+Projekt zaliczeniowy – Programowanie Front-end
 
-W tym repozytorium znajdziecie szablon projektu, który można wykorzystać przy tworzeniu projektu semestralnego. Zawiera on skonfigurowane podstawowe biblioteki, które mogą być przydatne podczas pracy oraz proponowaną skturkturę katalogów.
+## Opis projektu
+MetGo to aplikacja front-endowa napisana w React, służąca do prezentacji prognozy pogody dla wybranych miast.  
+Projekt został wykonany jako projekt zaliczeniowy z przedmiotu Programowanie Front-end.
+Wykorzystałem szablon projektowy udostępniony przez prowadzącego.
+
+Aplikacja wykorzystuje dane statyczne (mockowane) zapisane w kodzie – zgodnie z wymaganiami zaliczenia nie ma obowiązku korzystania z rzeczywistych API pogodowych.
+
+---
+
+## Funkcjonalności
+Projekt spełnia wszystkie wymagania konieczne.
+
+- wyświetlanie listy dla 5 różnych miejscowośći na ekranie głównym,
+- możliwość przejścia do szczegółowego widoku wybranej miejscowości,
+- prezentacja:
+  - bieżącej temperatury (°C),
+  - bieżących warunków pogodowych (w formie ikony),
+  - prognozy pogody na 5 dni,
+  - prawdopodobieństwa opadów (%),
+  - rodzaju i ilości opadów (mm/m²),
+  - prędkości i kierunku wiatru,
+  - stopnia zachmurzenia (%),
+- spójne nazewnictwo w całej aplikacji,
+- przełączanie widoków bez przeładowania strony,
+- zastosowanie stylów CSS (czytelne kafelki, zielone tło aplikacji).
+
+---
+
+## Technologie
+- **React**
+- **Hooks**:
+  - `useState`
+  - `useEffect`
+  - `useCallback`
+  - `useMemo`
+- CSS
+- Node.js + npm
+
+---
 
 ## Jak uruchomić projekt
 
-W pierwszej kolejności należy użyć narzędzia NVM do wybrania odpowiedniej wersji Node.js:
-```shell
-nvm use
-```
-
-Jeżeli narzędzie zwróci błąd o tym, że obecnie nie jest zainstalowana żądana wersja Node'a, wówczas należy użyć komendy:
-```shell
-nvm install 20.18.0
-nvm use
-```
+### 1. Wymagania
+- Node.js (zalecana wersja: **20.x**)
+- npm
 
 Następnie należy zainstalować biblioteki wymagane do uruchomienia projektu:
-```shell
+
 npm install
-```
 
 Potem projekt można uruchomić w przeglądarce używając polecenia:
-```shell
+
 npm start
-```
 
-## Lista zainstalowanych bibliotek
 
-* React,
-* React Redux + ReduxJS Toolkit,
-* React Router Dom,
-* Axios,
-* ESLint + Prettier
+Aplikacja uruchomi się domyślnie pod adresem:
 
-## Struktura katalogów
-
-* `components` - katalog zawierający pomniejsze komponenty, które mogą zostać wykorzystane do budowy podstron aplikacji,
-* `constants` - zawiera definicje wszystkich stałych, typów wyliczeniowych,
-* `functions` - katalog z funkcjami pomocniczymi,
-* `hooks` - zawiera definicje dedykowanych dla aplikacji hook'ów
-* `services` - katalog zawierający funkcje i klasy odpowiedzialne za np. komunikację z REST API,
-* `slices` - katalog zawierający definicje reducerów (biblioteka Redux).
+http://localhost:3000
 
 
